@@ -431,7 +431,7 @@ button:not(.menu-toggle) {
                     gap: .5rem;
 
                     p {
-                        font-weight: 200;
+                        font-weight: 300;
 
                         & strong {
                         font-weight: 500;
